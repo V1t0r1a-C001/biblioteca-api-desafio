@@ -19,7 +19,7 @@ Projeto desenvolvido em C# (.NET) para simular o controle de uma biblioteca, inc
 Clone o repositório:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/biblioteca-api-desafio.git
+git clone https://github.com/V1t0r1a-C001/biblioteca-api-desafio.git
 ```
 
 Acesse a pasta:
